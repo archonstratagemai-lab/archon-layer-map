@@ -1,0 +1,64 @@
+Gate (layer),Gates,Done,Open,Blocked,Not Needed,% complete,Layer verdict
+1 Blockchain,,,,,,,Devnet done. Mainnet BLOCKED.
+2 Validators,,,,,,,Rented from Solana.
+3 Token,,,,,,,Design proved on devnet.
+4 Wallets & Keys,,,,,,,Designed. Hardware/HSM/box/Seat 5 NOT assembled.
+5 Roads & Fees,,,,,,,Locked by design. Gas onboarding open.
+6 Smart Contracts,,,,,,,Devnet tests pass. Independent audit missing.
+7 Layer 2,,,,,,,Correctly absent.
+8 Bridges,,,,,,,Correctly absent.
+9 Stablecoins,,,,,,,Correctly absent.
+10 Exchanges,,,,,,,No listing. Blocked.
+11 Liquidity,,,,,,,No pool. Liquidity last.
+12 Membership Lock,,,,,,,Designed. Tiers unapproved. No yield.
+13 Oracles,,,,,,,Correctly absent.
+14 Plumbing,,,,,,,Metadata placeholder — must host.
+15 Custody,,,,,,,"Multisigs designed, not assembled."
+16 DAO,,,,,,,"Designed, not formed. Sqrt weakness open."
+17 Legal & Tax,,,,,,,Counsel/entity/CPA/disclosures open.
+18 Bots & MEV,,,,,,,No market yet. Defense plan owed.
+19 Front Door,,,,,,,Not built. Phone proof owed.
+20 Demand,,,,,,,Unproven. This is the biggest missing layer.
+21 Asset & Wrapper,,,,,,,"Clean-room method. No Class B asset, issuer, or offering route yet."
+22 Separation of Duties,,,,,,,No custodian/administrator/TA/auditor/distributor engaged.
+23 Permissioned Register,,,,,,,No KYC/whitelist/screening live. Regulated lane only.
+24 Reserve & NAV,,,,,,,"No reserves, NAV, or redemption terms. No backing claim today."
+25 Custody & Addresses,,,,,,,No official mainnet registry yet. Fake-token risk named.
+26 Portfolio OS,,,,,,,"Aladdin-style OS is a spec, not a built system."
+27 Distribution & Liquidity,,,,,,,"No venue, market maker, or collateral use approved."
+28 Fees & Fiduciary,,,,,,,"No fee schedule, fiduciary policy, insurance, or wind-down yet."
+29 external-method-A Foundation,,,,,,,"No policy, allocation, custody, or revenue funding yet."
+30 external-method-B Become the Bank,,,,,,,Locked until foundation + revenue proven. Lock pays no yield.
+31 external-method-N Native Access,,,,,,,Locked until profits exist. Core principal fenced off.
+32 external-method Sequence & Risk,,,,,,,Protect → Income → Asymmetric. Claims gate owed.
+33 Strategic Allocation,,,,,,,"Percentages PROPOSED, unapproved (G113). Stage 0: attention is the allocation."
+34 Revenue Waterfall & Reserves,,,,,,,Waterfall proposed; CPA % + counsel + first sale all pending.
+35 Mature Treasury Targets,,,,,,,"Targets proposed; no treasury, custody, or vetted instruments yet."
+36 Risk Budget & Liquidity,,,,,,,Caps/floor/tiers designed; nothing in force until policy adopted.
+37 Rebalance & Dashboard,,,,,,,"Model built; no live data, phone proof owed."
+38 Phase B/N Unlocks,,,,,,,Both locked. Phase B needs revenue+reserves; Phase N needs realized profits.
+39 Claims & Funnel,,,,,,,Substantiation + claim gate in progress; funnel/pricing transparency owed.
+40 Academy Delivery,,,,,,,"Pillars designed; curriculum time, mentors, community, guides owed."
+41 AI Infrastructure Thesis,,,,,,,Research-only watchlist; own AI operating assets first; no track record.
+42 Provider & Yield Screening,,,,,,,Screening/yield proof owed; Phase B locked; stablecoin honesty module owed.
+43 Homepage Proof & Claims,,,,,,,Metrics/testimonials/logos/credentials/events/SLA all Proof-Ledger gated; none published yet.
+44 Homepage Conversion,,,,,,,"Blueprint designed; page, FAQ, free session, partner invite, analytics owed. Phone proof owed."
+45 Community & Security Onboarding,,,,,,,Intake vetting/conflicts/no-advice/no-custody + simulation tables + security onboarding owed.
+46 All-Weather Regime & Risk,,,,,,,"Regime matrix + no-double-count check designed; risk model, stress/2022 replay, rebalance policy owed. No capital."
+47 Wrapper & Custody Diligence,,,,,,,"Scorecard/caps designed; legal title, custody threat model, eligibility owed. No products held."
+48 All-Weather Claims & Mentor,,,,,,,Forecast/language corrections recorded; mentor boundary + Phase A completion definition owed.
+49 Affiliate Terms & Tracking,,,,,,,"Rate-card template designed; agreement, tracking test, dashboard owed. No affiliates."
+50 Affiliate Compliance & Claims,,,,,,,"Disclosure templates designed; claims library, monitoring, termination owed. FTC-gated."
+51 Affiliate Payout & Operations,,,,,,,"Payout blocked on genuine sales; tax, fraud, manager SLA owed. Cash only."
+52 About Proof & People,,,,,,,"Metric definitions designed; founder bio, roster truth, values audit owed."
+53 About Trust & Give-Back,,,,,,,Foundation governance blocked (none exists); media/reviews/FAQ/blueprint owed.
+54 Macro Thesis Ledger,,,,,,,"Ledger designed; definitions, scenarios/falsifiers, media disclosure owed."
+55 Advertorial Audit,,,,,,,Disclosure/concentration/liquidity/hedge/exclusivity audits owed; yield blocked.
+56 Newsletter Funnel Compliance,,,,,,,"Claim ledger designed; counsel, denominator, renewal, scarcity, conflicts owed. No newsletter."
+57 Orbital Compute Diligence,,,,,,,Authorization framework designed; thermal/launch/network/debris owed; supplier bet blocked at $0 capital.
+58 Member Terms & Fair Contracting,,,,,,,Clause ledger + fair-terms standard designed; entity/dispute counsel-blocked; no ARCHON terms exist.
+59 Entertainment Infrastructure,,,,,,,THE PICK: loop + five layers designed; VAULT/American Discount exact-yes parked; NFT trigger proposed; token locked.
+60 AI Hedgefund Simulation (Paper Only),,,,,,,"Paper only: AURELIA proposes, owner approves, all logged for briefing; no leverage, kill/drawdown owed; graduation BLOCKED (legal/audit/capital)."
+61 Full-Spectrum Investment Education & Research,,,,,,,Four pillars + ladder designed; equities/private-angel expansion gated; attorney/advice gate G285 BLOCKED — education only until counsel clears.
+62 Web3 Interactive Learning Experience Ecosystem,,,,,,,"Four worlds + quest/mentor/credential/community design; access, asset, wallet, contract, and legal gates BLOCKED — no mint/sale; pilot + phone proof owed."
+TOTAL,,,,,,,Hard rule: no mainnet/sale/liquidity until audit + legal + Seat 5 + hardware + Archon-IX approval.
